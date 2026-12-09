@@ -4,13 +4,7 @@ A single-page demonstration site for a watch repair, appraisal, and retail shop,
 
 ## Run it
 
-Serve the folder with any static file server, for example with Node.js:
-
-```bash
-npx http-server -p 8765
-```
-
-Then visit `http://localhost:8765`. A server is recommended rather than opening `index.html` directly, so scripts and photographs load together.
+Open `index.html` in a current browser. For the photographs and scripts to load together, the page is best viewed from any local preview or hosting setup that serves the folder as static files.
 
 ## Structure
 
