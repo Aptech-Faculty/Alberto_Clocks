@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Alberto Watch Company</title>
+  <meta name="description" content="Alberto Watch Company demonstration site: repair, appraisal, and a sample catalog of watches. Prices are illustrative. The showroom address is a placeholder.">
+  <link rel="icon" href="assets/logo/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a class="skip" href="#home">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-top">
+      <a class="logo" href="#home">
+        <span class="logo-mark">Alberto</span>
+        <span class="logo-sub">Watch Company</span>
+      </a>
+      <div class="header-tools">
+        <button type="button" class="icon-btn" id="open-search" aria-label="Search the catalog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"></circle><path d="M16 16l5 5"></path></svg>
+        </button>
+        <button type="button" class="icon-btn" id="open-shortlist" aria-label="Open shortlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8V7a3 3 0 0 1 6 0v1"></path></svg>
+          <span class="bag-count" id="shortlist-count" hidden>0</span>
+        </button>
+        <p class="visitors">
+          <span class="visitors-label">Visitors</span>
+          <strong id="visitor-count">001284</strong>
+          <span class="visually-hidden">This figure is stored in this browser only and is not a company-wide visitor count.</span>
+        </p>
+        <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="visually-hidden">Menu</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="desktop-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li class="has-sub">
+          <a href="#products">Products</a>
+          <ul class="sub">
+            <li><a href="#luxury">Luxury</a></li>
+            <li><a href="#vintage">Vintage</a></li>
+            <li><a href="#smart">Smart Watches</a></li>
+            <li><a href="#classic">Classic</a></li>
+            <li><a href="#sports">Sports</a></li>
+            <li><a href="#designer">Designer</a></li>
+            <li><a href="#mens">Men's</a></li>
+            <li><a href="#womens">Women's</a></li>
+            <li><a href="#pricelist">Price List</a></li>
+          </ul>
+        </li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#locator">Store Locator</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#support">Support</a></li>
+      </ul>
+    </nav>
+    <nav class="mobile-nav" id="mobile-nav" hidden aria-label="Mobile">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li class="mobile-sub"><a href="#luxury">Luxury</a></li>
+        <li class="mobile-sub"><a href="#vintage">Vintage</a></li>
+        <li class="mobile-sub"><a href="#smart">Smart Watches</a></li>
+        <li class="mobile-sub"><a href="#classic">Classic</a></li>
+        <li class="mobile-sub"><a href="#sports">Sports</a></li>
+        <li class="mobile-sub"><a href="#designer">Designer</a></li>
+        <li class="mobile-sub"><a href="#mens">Men's</a></li>
+        <li class="mobile-sub"><a href="#womens">Women's</a></li>
+        <li class="mobile-sub"><a href="#pricelist">Price List</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#locator">Store Locator</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#support">Support</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <noscript>
+    <p class="noscript">JavaScript is off, so filters, popups, the visitor count, and the ticker will not run. Sample contact details are in Contact, and a plain price list follows the catalog.</p>
+  </noscript>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="kicker">Repair · Appraisal · Retail</p>
+        <h1>Timeless elegance. Engineered for every moment.</h1>
+        <p class="lede">Discover exceptional timepieces where precision meets craftsmanship. Explore our curated collection of iconic watches.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">Explore Collection</a>
+          <a class="btn btn-line" href="#about">Discover Our Story</a>
+        </div>
+        <p class="fine-print">Every price on this page is illustrative. A photograph is used only when the dial matches the brand. The Michael Kors, Bulova, and Hamilton rows are sample listings, not stock on a shelf; their photographs come from retailer product pages.</p>
+      </div>
+    </section>
+
+    <section class="band" id="collections">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">01 — Collections</p>
+          <h2>Eight ways into the case.</h2>
+          <p>Choose a line and the catalog below fills with that list. The page does not reload.</p>
+        </div>
+        <div class="case-board">
+          <a class="case case-luxury" href="#luxury">
+            <img src="assets/images/blue.jpg" alt="Rolex Submariner Date in steel and gold">
+            <span><small>01</small><strong>Luxury Watches</strong><em>Explore collection</em></span>
+          </a>
+          <a class="case case-vintage" href="#vintage">
+            <img src="assets/images/vintage.jpg" alt="Open-face pocket watch hanging from a chain">
+            <span><small>02</small><strong>Vintage Watches</strong><em>Explore collection</em></span>
+          </a>
+          <a class="case case-smart" href="#smart">
+            <img src="assets/images/flat.jpg" alt="Apple Watch on a wrist in the rain">
+            <span><small>03</small><strong>Smart Watches</strong><em>Explore collection</em></span>
+          </a>
+          <a class="case case-classic" href="#classic">
+            <img src="assets/images/chrono.jpg" alt="Seiko automatic with a black dial">
+            <span><small>04</small><strong>Classic Watches</strong><em>Explore collection</em></span>
+          </a>
+          <a class="case case-sports" href="#sports">
+            <img src="assets/images/sport.jpg" alt="Omega Seamaster Planet Ocean chronograph">
+            <span><small>05</small><strong>Sports Watches</strong><em>Explore collection</em></span>
+          </a>
+          <a class="case case-designer" href="#designer">
+            <img src="assets/images/women.jpg" alt="Fossil chronograph with a cream dial">
+            <span><small>06</small><strong>Designer Watches</strong><em>Explore collection</em></span>
+          </a>
+          <a class="case case-mens" href="#mens">
+            <img src="assets/images/macro.jpg" alt="Rolex Explorer with a black dial">
+            <span><small>07</small><strong>Men's Watches</strong><em>Explore collection</em></span>
+          </a>
+          <a class="case case-womens" href="#womens">
+            <img src="assets/images/dress.jpg" alt="Slim rose-gold dress watch with an unmarked dial">
+            <span><small>08</small><strong>Women's Watches</strong><em>Explore collection</em></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">02 — Catalog</p>
+          <h2>What is actually in the photographs.</h2>
+          <p class="catalog-note">Rolex, Omega, Citizen Eco-Drive, Seiko, Tissot, IWC, Fossil, Braun, Festina, Arbre London, Michael Kors, Bulova, and Hamilton appear because those names are on the dials. The Michael Kors, Bulova, and Hamilton rows are sample listings with retailer product photographs, not stock on a shelf. Filter, search, or sort. Open any row for the full note.</p>
+        </div>
+        <div class="catalog-layout">
+        <form class="filters rail" id="filters" role="search">
+          <p class="rail-title">Filter the tray</p>
+          <label>Search
+            <input id="catalog-search" type="search" placeholder="Name or brand" autocomplete="off">
+          </label>
+          <label>Collection
+            <select id="filter-line">
+              <option value="all">All collections</option>
+              <option value="luxury">Luxury</option>
+              <option value="vintage">Vintage</option>
+              <option value="smart">Smart Watches</option>
+              <option value="classic">Classic</option>
+              <option value="sports">Sports</option>
+              <option value="designer">Designer</option>
+              <option value="mens">Men's</option>
+              <option value="womens">Women's</option>
+            </select>
+          </label>
+          <label>Brand
+            <select id="filter-brand"><option value="all">All brands</option></select>
+          </label>
+          <label>Price
+            <select id="filter-price">
+              <option value="all">Any illustrative price</option>
+              <option value="u500">Under $500</option>
+              <option value="mid">$500 – $2,000</option>
+              <option value="high">$2,000 – $8,000</option>
+              <option value="top">Over $8,000</option>
+            </select>
+          </label>
+          <label>Sort
+            <select id="filter-sort">
+              <option value="featured">As listed</option>
+              <option value="name">Name</option>
+              <option value="asc">Price, low to high</option>
+              <option value="desc">Price, high to low</option>
+            </select>
+          </label>
+          <button type="button" class="btn btn-dark-line" id="filter-clear">Clear</button>
+        </form>
+        <div class="catalog-main">
+        <p id="catalog-count" aria-live="polite">Loading the case…</p>
+        <div class="catalog-grid" id="catalog-grid"></div>
+        <noscript>
+          <ul class="fallback-list">
+            <li>Rolex Submariner Date — $14,850 illustrative</li>
+            <li>Rolex Explorer — $7,450 illustrative</li>
+            <li>Rolex Oyster Perpetual — $5,890 illustrative</li>
+            <li>Omega Seamaster Diver 300M Chronograph — $9,200 illustrative</li>
+            <li>Omega Seamaster Planet Ocean Chronograph — $8,750 illustrative</li>
+            <li>IWC Portugieser — $13,200 illustrative</li>
+            <li>Citizen Eco-Drive Chronograph — $425 illustrative</li>
+            <li>Seiko Automatic dress watch — $480 illustrative</li>
+            <li>Tissot Chronograph — $695 illustrative</li>
+            <li>Fossil Chronograph, cream dial — $168 illustrative</li>
+            <li>Fossil Chronograph, black case — $195 illustrative</li>
+            <li>Braun Classic — $240 illustrative</li>
+            <li>Festina Dress watch — $155 illustrative</li>
+            <li>Arbre London Automatic — $210 illustrative</li>
+            <li>Unmarked rose-gold dress watch — $125 illustrative</li>
+            <li>Unsigned open-face pocket watch — $360 illustrative</li>
+            <li>Apple Watch — $399 illustrative</li>
+            <li>Michael Kors Lexington — $250 illustrative, retailer product photograph</li>
+            <li>Michael Kors Bradshaw — $278 illustrative, retailer product photograph</li>
+            <li>Michael Kors Access — $295 illustrative, retailer product photograph</li>
+            <li>Bulova Classic Surveyor — $425 illustrative, retailer product photograph</li>
+            <li>Bulova Lunar Pilot — $595 illustrative, retailer product photograph</li>
+            <li>Hamilton Khaki Field Automatic — $645 illustrative, retailer product photograph</li>
+          </ul>
+        </noscript>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="pricelist">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">03 — Price list</p>
+          <h2>The same numbers as the catalog.</h2>
+          <p class="table-note">Illustrative prices for this demonstration. They are not offers to sell and they are not verified retail prices.</p>
+        </div>
+        <div class="filters">
+          <label>Collection
+            <select id="price-line">
+              <option value="all">All collections</option>
+              <option value="luxury">Luxury</option>
+              <option value="vintage">Vintage</option>
+              <option value="smart">Smart Watches</option>
+              <option value="classic">Classic</option>
+              <option value="sports">Sports</option>
+              <option value="designer">Designer</option>
+              <option value="mens">Men's</option>
+              <option value="womens">Women's</option>
+            </select>
+          </label>
+          <label>Sort
+            <select id="price-sort">
+              <option value="featured">As listed</option>
+              <option value="name">Name</option>
+              <option value="asc">Price, low to high</option>
+              <option value="desc">Price, high to low</option>
+            </select>
+          </label>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Photograph</th>
+                <th scope="col">Watch</th>
+                <th scope="col">Brand</th>
+                <th scope="col">Category</th>
+                <th scope="col">Price</th>
+                <th scope="col">Details</th>
+              </tr>
+            </thead>
+            <tbody id="price-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-navy" id="technology">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">04 — Technology</p>
+          <h2>How the watches in this case keep time.</h2>
+          <p>Eight short notes, tied to pieces you can open above. No diagram is pretending to be a service manual.</p>
+        </div>
+        <div class="tech-list">
+          <article class="tech-row">
+            <img src="assets/images/women.jpg" alt="Fossil chronograph, a typical quartz fashion watch">
+            <div>
+              <p class="idx">01</p>
+              <h3>Quartz movement</h3>
+              <p>A quartz watch uses a battery and a vibrating crystal to step the hands. Most fashion chronographs, including the Fossil pieces here, are built this way even when the dial does not say “quartz.”</p>
+              <p class="advantage">Advantage: little daily attention, until the battery is due.</p>
+            </div>
+          </article>
+          <article class="tech-row">
+            <img src="assets/images/chrono.jpg" alt="Seiko with Automatic printed on the dial">
+            <div>
+              <p class="idx">02</p>
+              <h3>Automatic movement</h3>
+              <p>A rotor inside the case winds the mainspring as the wearer moves. The Seiko in the catalog has “Automatic” printed under the hands.</p>
+              <p class="advantage">Advantage: no battery, provided the watch is worn often enough that the spring does not run down.</p>
+            </div>
+          </article>
+          <article class="tech-row">
+            <img src="assets/images/datejust.jpg" alt="IWC with an open aperture onto the balance">
+            <div>
+              <p class="idx">03</p>
+              <h3>Mechanical movement</h3>
+              <p>A mechanical watch stores energy in a spring and lets it out through gears. Hand-wound pieces need a few turns of the crown. The IWC photograph shows an aperture onto that mechanism.</p>
+              <p class="advantage">Advantage: it can be cleaned, oiled, and kept for decades.</p>
+            </div>
+          </article>
+          <article class="tech-row">
+            <img src="assets/images/bench.jpg" alt="Citizen Eco-Drive chronograph, which charges from light" style="object-position: center 20%">
+            <div>
+              <p class="idx">04</p>
+              <h3>Solar-powered technology</h3>
+              <p>A solar watch puts a cell under the dial and turns light into a stored charge. A window sill does the work a battery change used to do.</p>
+              <p class="advantage">Advantage: the case stays closed between services.</p>
+            </div>
+          </article>
+          <article class="tech-row">
+            <img src="assets/images/bench.jpg" alt="Close view of the Citizen Eco-Drive dial" style="object-position: center 55%">
+            <div>
+              <p class="idx">05</p>
+              <h3>Citizen Eco-Drive</h3>
+              <p>Eco-Drive is Citizen’s light-powered movement. The chronograph in this catalog is also marked radio-controlled, so it can set itself from a time signal when reception allows.</p>
+              <p class="advantage">Advantage: the dial charges the watch, and the signal corrects the hands.</p>
+            </div>
+          </article>
+          <article class="tech-row">
+            <img src="assets/images/flat.jpg" alt="Apple Watch showing a digital face">
+            <div>
+              <p class="idx">06</p>
+              <h3>Smartwatch technology</h3>
+              <p>A smartwatch is a small computer on a strap. The Apple Watch photograph is one example. The Michael Kors Access row is the fashion version of the same idea: notifications, a daily charge, and a module this bench does not overhaul.</p>
+              <p class="advantage">Advantage: messages and activity data. Tradeoff: it is not serviced like a mechanical calibre.</p>
+            </div>
+          </article>
+          <article class="tech-row">
+            <img src="assets/images/sport.jpg" alt="Omega Planet Ocean with chronograph subdials and pushers">
+            <div>
+              <p class="idx">07</p>
+              <h3>Chronograph</h3>
+              <p>Extra hands that start, stop, and reset. The Omega Seamaster and Planet Ocean photographs both show the pushers and the subdials. Bulova’s Lunar Pilot sample is a chronograph too.</p>
+              <p class="advantage">Advantage: timing a short interval without a second watch.</p>
+            </div>
+          </article>
+          <article class="tech-row">
+            <img src="assets/images/blue.jpg" alt="Rolex Submariner Date with 300 m printed on the dial">
+            <div>
+              <p class="idx">08</p>
+              <h3>Water resistance</h3>
+              <p>The figure on a dial is a laboratory rating. The Submariner photograph is marked 300 m, which is a dive rating. A watch marked 30 m is meant for rain and washing hands, not a pool. Gaskets age, so the number is only as good as the last pressure test.</p>
+              <p class="advantage">Advantage: a clear limit, if you read it before the water does.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="services">
+      <div class="wrap">
+        <figure class="bench-banner">
+          <img src="assets/images/macro.jpg" alt="Steel Rolex Explorer on a dark surface, the kind of watch a bench would inspect before quoting">
+          <figcaption>
+            <p class="kicker">05 — Bench</p>
+            <h2>Repair, appraisal, and the ordinary jobs.</h2>
+            <p>Requesting a service here only fills a demonstration form. It does not book the bench.</p>
+          </figcaption>
+        </figure>
+        <ol class="service-list">
+              <li>
+                <div>
+                  <h3>Watch repair</h3>
+                  <p>Slipped hands, a broken stem, a watch that stops. The piece is looked at before any work is priced.</p>
+                </div>
+                <button type="button" class="btn btn-dark-line" data-service="Watch repair">Request this service</button>
+              </li>
+              <li>
+                <div>
+                  <h3>Battery replacement</h3>
+                  <p>A new cell and a look at the seal. Water-resistant cases are not opened casually.</p>
+                </div>
+                <button type="button" class="btn btn-dark-line" data-service="Battery replacement">Request this service</button>
+              </li>
+              <li>
+                <div>
+                  <h3>Mechanical servicing</h3>
+                  <p>Disassembly, cleaning, fresh oil, and timing. The quote comes after inspection, not from this form.</p>
+                </div>
+                <button type="button" class="btn btn-dark-line" data-service="Mechanical servicing">Request this service</button>
+              </li>
+              <li>
+                <div>
+                  <h3>Watch cleaning</h3>
+                  <p>Case and bracelet, on the outside, unless a movement service is already open.</p>
+                </div>
+                <button type="button" class="btn btn-dark-line" data-service="Watch cleaning">Request this service</button>
+              </li>
+              <li>
+                <div>
+                  <h3>Watch appraisal</h3>
+                  <p>A written opinion of what the piece is, and a value range for insurance or a sale. This page does not produce that document.</p>
+                </div>
+                <button type="button" class="btn btn-dark-line" data-service="Watch appraisal">Request this service</button>
+              </li>
+              <li>
+                <div>
+                  <h3>Strap replacement</h3>
+                  <p>Leather, rubber, or a bracelet sized at the counter.</p>
+                </div>
+                <button type="button" class="btn btn-dark-line" data-service="Strap replacement">Request this service</button>
+              </li>
+              <li>
+                <div>
+                  <h3>Watch restoration</h3>
+                  <p>Dial, hands, and case work on older watches. No turnaround is promised here because none has been measured.</p>
+                </div>
+                <button type="button" class="btn btn-dark-line" data-service="Watch restoration">Request this service</button>
+              </li>
+          </ol>
+          <form class="form-card ticket" id="service-form" novalidate>
+            <h3>Service inquiry</h3>
+            <p class="form-note">Demonstration only. Submitting does not contact the shop.</p>
+            <div class="ticket-fields">
+            <label class="field"><span>Name</span>
+              <input id="service-name" name="name" type="text" autocomplete="name" required aria-describedby="err-service-name">
+              <small class="field-error" data-for="service-name" id="err-service-name"></small>
+            </label>
+            <label class="field"><span>Email</span>
+              <input id="service-email" name="email" type="email" autocomplete="email" required aria-describedby="err-service-email">
+              <small class="field-error" data-for="service-email" id="err-service-email"></small>
+            </label>
+            <label class="field"><span>Phone</span>
+              <input id="service-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="err-service-phone">
+              <small class="field-error" data-for="service-phone" id="err-service-phone"></small>
+            </label>
+            <label class="field"><span>Service</span>
+              <select id="service-type" name="service" required aria-describedby="err-service-type">
+                <option value="">Choose a service</option>
+                <option>Watch repair</option>
+                <option>Battery replacement</option>
+                <option>Mechanical servicing</option>
+                <option>Watch cleaning</option>
+                <option>Watch appraisal</option>
+                <option>Strap replacement</option>
+                <option>Watch restoration</option>
+              </select>
+              <small class="field-error" data-for="service-type" id="err-service-type"></small>
+            </label>
+            <label class="field"><span>Watch brand</span>
+              <input id="service-brand" name="brand" type="text" required aria-describedby="err-service-brand">
+              <small class="field-error" data-for="service-brand" id="err-service-brand"></small>
+            </label>
+            <label class="field"><span>What is wrong</span>
+              <textarea id="service-issue" name="issue" required aria-describedby="err-service-issue"></textarea>
+              <small class="field-error" data-for="service-issue" id="err-service-issue"></small>
+            </label>
+            </div>
+            <button class="btn" type="submit">Submit request</button>
+            <p class="form-success" role="status" hidden></p>
+          </form>
+      </div>
+    </section>
+
+    <section class="band band-white" id="support">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">06 — Support</p>
+          <h2>Before you bring a watch in.</h2>
+        </div>
+        <div class="support-grid">
+          <div>
+            <p>Bring the watch, any box or papers you still have, and a note of the last time the case was opened. For a listing on this page, mention the brand and the model name from the popup.</p>
+            <p>Smartwatch modules are not overhauled here. A strap or a battery, yes. A dead board, no.</p>
+            <p>Questions go to the sample phone and email. Those details are placeholders, printed again on the right and on the contact section.</p>
+            <p><a class="btn btn-dark-line" href="#services">Go to the service form</a></p>
+          </div>
+          <div class="address-card" aria-label="Sample contact details">
+            <strong>Alberto Watch Company</strong>
+            <p class="sample-flag">Sample contact details. Not a verified shop location.</p>
+            <p>Sample showroom (placeholder)<br>100 Demonstration Avenue<br>Sample City, ST 00000</p>
+            <p><a href="tel:+10005550199">(000) 555-0199</a><br><a href="mailto:hello@albertowatch.example">hello@albertowatch.example</a></p>
+            <p>Hours (sample): Tuesday–Saturday, 10:00 a.m.–6:00 p.m.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">07 — Gallery</p>
+          <h2>Photographs, with the dial left readable.</h2>
+          <p>Open any frame. Arrow keys move through the set.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/macro.jpg" alt="Rolex Explorer, black dial, steel bracelet"></button>
+            <figcaption>Rolex Explorer</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/blue.jpg" alt="Two-tone Rolex Submariner Date"></button>
+            <figcaption>Rolex Submariner Date</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/hero.jpg" alt="Omega Seamaster chronograph with a blue dial"></button>
+            <figcaption>Omega Seamaster chronograph</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/sport.jpg" alt="Omega Planet Ocean chronograph"></button>
+            <figcaption>Omega Planet Ocean</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/bench.jpg" alt="Citizen Eco-Drive chronograph on wet stones"></button>
+            <figcaption>Citizen Eco-Drive</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/datejust.jpg" alt="IWC Portugieser on a black background"></button>
+            <figcaption>IWC Portugieser</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/sub.jpg" alt="Rolex Oyster Perpetual on a book"></button>
+            <figcaption>Rolex Oyster Perpetual</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/chrono.jpg" alt="Seiko automatic on a dark bench"></button>
+            <figcaption>Seiko automatic</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/vintage.jpg" alt="Unsigned open-face pocket watch"></button>
+            <figcaption>Unsigned pocket watch</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/gold.jpg" alt="Tissot chronograph in rose gold tone"></button>
+            <figcaption>Tissot chronograph</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/wrist.jpg" alt="Black Fossil chronograph"></button>
+            <figcaption>Fossil chronograph</figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" data-gallery><img src="assets/images/classic.jpg" alt="Braun watch with a yellow second hand"></button>
+            <figcaption>Braun classic</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" id="locator">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">08 — Store locator</p>
+          <h2>Find us on the map.</h2>
+          <p>The pin marks a demonstration location for the sample showroom. Replace the address card when an official one exists.</p>
+        </div>
+        <div class="locator-grid">
+          <div class="address-card">
+            <strong>Alberto Watch Company</strong>
+            <p class="sample-flag">Sample information. Replace it when an official address exists.</p>
+            <p>Sample showroom (placeholder)<br>100 Demonstration Avenue<br>Sample City, ST 00000</p>
+            <p>Phone: <a href="tel:+10005550199">(000) 555-0199</a><br>Email: <a href="mailto:hello@albertowatch.example">hello@albertowatch.example</a></p>
+            <p>Hours (sample): Tuesday–Saturday, 10:00 a.m.–6:00 p.m. Closed Sunday and Monday.</p>
+          </div>
+          <figure class="map-frame">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-73.9850%2C40.7540%2C-73.9730%2C40.7600&amp;layer=mapnik&amp;marker=40.7569%2C-73.9790"
+              title="Map with a demonstration pin in Manhattan's jewelry district" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <figcaption>Demonstration pin — Manhattan's jewelry district, not a verified shop door.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="about">
+      <div class="wrap">
+        <figure class="about-plate">
+          <img src="assets/images/sub.jpg" alt="Rolex Oyster Perpetual with a black dial, photographed on a cloth-bound book">
+          <figcaption>Rolex Oyster Perpetual, photographed on a cloth-bound book.</figcaption>
+        </figure>
+        <div class="about-column">
+          <p class="kicker">09 — About</p>
+          <h2>More than a watch. A legacy of precision.</h2>
+          <p>Alberto Watch Company is described as a repair bench, an appraisal desk, and a retail case: new watches, older watches, and the work of keeping them running. This page does not add a founding year, a founder’s name, or an award list. None of those were supplied.</p>
+          <p>The brands named for the shop are Michael Kors, Rolex, Citizen Eco-Drive, and Bulova, along with whatever else is honestly in the case. Here, that “whatever else” is whatever the photographs actually show — Omega, Seiko, Tissot, IWC, Fossil, Braun, Festina, Arbre London — plus sample rows where a matching picture was not available.</p>
+          <p>Email, phone, and address for the demonstration:</p>
+          <div class="address-card">
+            <strong>Alberto Watch Company</strong>
+            <p class="sample-flag">Sample contact details.</p>
+            <p>100 Demonstration Avenue<br>Sample City, ST 00000</p>
+            <p><a href="tel:+10005550199">(000) 555-0199</a><br><a href="mailto:hello@albertowatch.example">hello@albertowatch.example</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" id="contact">
+      <div class="contact-band">
+        <div class="contact-copy">
+          <p class="kicker">10 — Contact</p>
+          <h2>Write, or use the sample line.</h2>
+          <div class="address-card">
+            <strong>Alberto Watch Company</strong>
+            <p class="sample-flag">Placeholders until official details are provided.</p>
+            <p>Sample showroom (placeholder)<br>100 Demonstration Avenue<br>Sample City, ST 00000</p>
+            <p>Phone: <a href="tel:+10005550199">(000) 555-0199</a><br>Email: <a href="mailto:hello@albertowatch.example">hello@albertowatch.example</a></p>
+            <p>Hours (sample): Tuesday–Saturday, 10:00 a.m.–6:00 p.m.</p>
+          </div>
+        </div>
+        <form class="form-card" id="contact-form" novalidate>
+          <h3>Contact form</h3>
+          <p class="form-note">Demonstration only. The message is not delivered.</p>
+          <label class="field"><span>Full name</span>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="err-contact-name">
+            <small class="field-error" data-for="contact-name" id="err-contact-name"></small>
+          </label>
+          <label class="field"><span>Email</span>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="err-contact-email">
+            <small class="field-error" data-for="contact-email" id="err-contact-email"></small>
+          </label>
+          <label class="field"><span>Subject</span>
+            <input id="contact-subject" name="subject" type="text" required aria-describedby="err-contact-subject">
+            <small class="field-error" data-for="contact-subject" id="err-contact-subject"></small>
+          </label>
+          <label class="field"><span>Message</span>
+            <textarea id="contact-message" name="message" required aria-describedby="err-contact-message"></textarea>
+            <small class="field-error" data-for="contact-message" id="err-contact-message"></small>
+          </label>
+          <button class="btn" type="submit">Send message</button>
+          <p class="form-success" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="sitemap">
+    <div class="wrap footer-grid">
+      <div>
+        <h2>Visit</h2>
+        <p>Alberto Watch Company<br>100 Demonstration Avenue<br>Sample City, ST 00000<br><a href="tel:+10005550199">(000) 555-0199</a><br><a href="mailto:hello@albertowatch.example">hello@albertowatch.example</a></p>
+      </div>
+      <div>
+        <h2>Sitemap</h2>
+        <ul class="sitemap">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#technology">Technology</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#locator">Store Locator</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#support">Support</a></li>
+          <li><a href="#pricelist">Price List</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>On this page</h2>
+        <p>© <span data-year>2026</span> Alberto Watch Company demonstration.</p>
+      </div>
+    </div>
+    <div class="wrap footer-end">
+      <p>Internet Explorer 11 is not a layout target. Current Chrome, Firefox, Edge, and Safari are. Grid, the dialogs, and the city lookup need those browsers. The written sections remain in the HTML if a script fails to run.</p>
+    </div>
+  </footer>
+
+  <div class="ticker" id="ticker">
+    <div class="ticker-track" aria-hidden="true">
+      <span class="ticker-seq"></span>
+      <span class="ticker-seq"></span>
+    </div>
+  </div>
+  <p class="visually-hidden" id="ticker-live" aria-live="polite"></p>
+
+  <div class="overlay" id="product-modal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-top">
+        <p id="modal-kicker">Details</p>
+        <button type="button" class="btn btn-line" id="modal-close">Close</button>
+      </div>
+      <div class="modal-grid">
+        <div class="modal-media" id="modal-media"></div>
+        <div class="modal-copy">
+          <p class="watch-brand" id="modal-brand"></p>
+          <h3 id="modal-title"></h3>
+          <p class="price" id="modal-price"></p>
+          <p id="modal-copy"></p>
+          <dl class="spec-list" id="modal-specs"></dl>
+          <div class="modal-actions">
+            <button type="button" class="btn" id="modal-save">Save to shortlist</button>
+          </div>
+          <div class="pager" style="margin-top:0.8rem">
+            <button type="button" class="btn btn-dark-line" id="modal-prev">Previous</button>
+            <button type="button" class="btn btn-dark-line" id="modal-next">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="lightbox" hidden>
+    <figure class="lightbox-panel" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+      <div class="lightbox-top">
+        <div class="pager">
+          <button type="button" class="btn btn-line" id="lightbox-prev">Previous</button>
+          <button type="button" class="btn btn-line" id="lightbox-next">Next</button>
+        </div>
+        <button type="button" class="btn btn-line" id="lightbox-close">Close</button>
+      </div>
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <div class="overlay" id="shortlist" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="shortlist-title">
+      <div class="sheet-head">
+        <h2 id="shortlist-title">Shortlist</h2>
+        <button type="button" class="btn btn-dark-line" id="shortlist-close">Close</button>
+      </div>
+      <p>This is not a checkout. Nothing is purchased or held.</p>
+      <div id="shortlist-items"></div>
+    </div>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/location.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
